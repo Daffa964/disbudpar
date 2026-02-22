@@ -1,0 +1,15 @@
+{
+    "$schema": "https://ui.shadcn.com/schema.json",
+    "style": "new-york",
+    "rsc": false,
+    "tailwind": {
+      "config": "frontend/tailwind.config.js",
+      "css": "frontend/app/global.css",
+      "baseColor": "stone",
+      "cssVariables": true
+    },
+    "aliases": {
+      "components": "@digital-tourism/ui-components/components",
+      "utils": "@digital-tourism/ui-components/utils"
+    }
+  }

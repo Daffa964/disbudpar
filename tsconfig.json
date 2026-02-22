@@ -1,0 +1,11 @@
+{
+    "compilerOptions": {
+      "baseUrl": ".",
+      "paths": {
+        "@digital-tourism/ui-components": ["ui-components/src/index.ts"],
+        "@digital-tourism/ui-components/*": ["ui-components/src/*"],
+        "@digital-tourism/shared-types": ["shared-types/src/index.ts"],
+        "@digital-tourism/shared-types/*": ["shared-types/src/*"],
+      }
+    }
+  }

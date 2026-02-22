@@ -1,0 +1,12 @@
+export const WEATHER_SUNNY = 'Cerah';
+export const WEATHER_SUNNY_CLOUDY = 'Cerah Berawan';
+export const WEATHER_CLOUDY = 'Berawan';
+export const WEATHER_HEAVY_CLOUDIES = 'Berawan Tebal';
+export const WEATHER_HAZY = "Udara Kabur";
+export const WEATHER_SMOGGY = "Asap";
+export const WEATHER_FOGGY = "Berkabut";
+export const WEATHER_DRIZZLE = 'Hujan Ringan';
+export const WEATHER_MODERATE_RAIN = "Hujan Sedang";
+export const WEATHER_HEAVY_RAIN = "Hujan Lebat";
+export const WEATHER_LOCAL_RAIN = "Hujan Lokal";
+export const WEATHER_THUNDER_RAIN = "Hujan Petir";

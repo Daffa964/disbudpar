@@ -1,0 +1,38 @@
+[
+    {
+        "title": "Kuliner",
+        "link": "/foods",
+        "shortDesc": "Kudus",
+        "image": "/images/explores/explore-1.png"
+    },
+    {
+        "title": "Tradisi",
+        "link": "/traditions",
+        "shortDesc": "Kudus",
+        "image": "/images/explores/explore-2.png"
+    },
+    {
+        "title": "Situs",
+        "link": "/historical-sites",
+        "shortDesc": "Sejarah",
+        "image": "/images/explores/explore-3.png"
+    },
+    {
+        "title": "Adat",
+        "link": "/cultures",
+        "shortDesc": "Budaya",
+        "image": "/images/explores/explore-4.png"
+    },
+    {
+        "title": "Oleh-oleh",
+        "link": "/souvenirs",
+        "shortDesc": "Khas Kudus",
+        "image": "/images/explores/explore-5.png"
+    },
+    {
+        "title": "Produk",
+        "link": "/products",
+        "shortDesc": "Lokal",
+        "image": "/images/explores/explore-6.png"
+    }
+]
